@@ -71,7 +71,7 @@ Description: system checkpoints and rollback for a Btrfs root in subvolume @
 
 Package: security-hub-firewall-mechanism
 Architecture: all
-Version: 0.6.0
+Version: 0.6.1
 Priority: optional
 Section: gnome
 Source: security-hub
@@ -82,12 +82,12 @@ Depends: python3:any, adduser, python3-gi, gir1.2-glib-2.0, ufw, nftables, polki
 Recommends: udisks2, pkexec | policykit-1, cryptsetup-bin, acl, exfatprogs, ntfs-3g, dosfstools
 Conflicts: security-center-firewall-mechanism
 Replaces: security-center-firewall-mechanism
-Filename: ./security-hub-firewall-mechanism_0.6.0_all.deb
-Size: 68178
-MD5sum: b7edd3e071d0275cedfd1207e21abf32
-SHA1: 75e5a764f5d3a41dd0e6b51acba2a7f272110cea
-SHA256: ef140fc01ac34299691ab165bc3149584f9645897b2ceec7a44c0b9ce95ba808
-SHA512: 3649c67120c5fd2e16b29d8842aa99539cf6cb2a67241baf11615b7e1728529103d57523f70582fd196c5771ae35555b9f80eadac8aec68f601303cb6e541b02
+Filename: ./security-hub-firewall-mechanism_0.6.1_all.deb
+Size: 68512
+MD5sum: f40a6f7c620e8b8834a0b3b8a89108c7
+SHA1: d47b295421addce9d6300606a8d370e34d40d058
+SHA256: 0c977257a75bb23836889780a604a1f4cacc6d49b3244a107b53c268e609b185
+SHA512: 149cd93c4242d3529254fdbf9417561ce5a07241aa9a590d1b402f1bb53464839643d6e29ac7c6ffaa87ea67573e5aeb2311a6f648deec049ab19e1b15241ae5
 Description: Root D-Bus mechanism for Warden Hub UFW controls
  Narrow system service exposing GetStatus and SetEnabled on the system bus,
  guarded by polkit admin authentication. Blocks further changes after an
@@ -101,24 +101,24 @@ Description: Root D-Bus mechanism for Warden Hub UFW controls
 
 Package: security-hub
 Architecture: all
-Version: 0.6.0
+Version: 0.6.1
 Priority: optional
 Section: gnome
 Maintainer: phlthydelphya <phlthydelphya@users.noreply.github.com>
-Installed-Size: 1032
+Installed-Size: 1052
 Provides: security-center
-Depends: init-system-helpers (>= 1.52), python3:any, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-glib-2.0, gir1.2-nm-1.0, network-manager, iproute2
-Recommends: security-hub-firewall-mechanism (= 0.6.0), wardenhub (>= 0.3.0), ufw, update-manager, gir1.2-packagekitglib-1.0, packagekit, network-manager-openvpn-gnome, gir1.2-gudev-1.0, udisks2
+Depends: init-system-helpers (>= 1.52), python3:any, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-glib-2.0, gir1.2-nm-1.0, network-manager, iproute2, accountsservice
+Recommends: security-hub-firewall-mechanism (= 0.6.1), wardenhub (>= 0.3.0), ufw, update-manager, gir1.2-packagekitglib-1.0, packagekit, network-manager-openvpn-gnome, gir1.2-gudev-1.0, udisks2
 Suggests: clamav-daemon, clamav-freshclam, python3-nautilus, apfs-dkms
 Conflicts: security-center
 Breaks: wardenhub (<< 0.3.0)
 Replaces: security-center
-Filename: ./security-hub_0.6.0_all.deb
-Size: 227272
-MD5sum: fbd909284d8a43062ceb69ed0176aee1
-SHA1: 82bebb7462edd0c63600c21b57ea2c76e7d0e723
-SHA256: b126da0f5ea9536a0800a7ccceb7e92f83740eeac8bc6aa8a2ade2db1acd4881
-SHA512: 8c1bbb60cb7369d0232ea6093dbd3d52ee0ec97aa07217f191b0fcb142ca4cecd3c38ae9c7ab95157e9ac11f875ad60d98feca8e2e8c462be289976810aa6cc6
+Filename: ./security-hub_0.6.1_all.deb
+Size: 231966
+MD5sum: 39d3cb8532dbcbba2579cbb39538f091
+SHA1: 523b76be8a6834c967d1be3663ced8538c15a8a8
+SHA256: 745862959aa3b28d4e207ee3f3a8e7235be6e527d5079a75687f367c3f330160
+SHA512: 13f58d276540c2d5b64f2a77e093e6fc139a5c46cd8b3f3f967adbef767fb22e667622ddec3caed7a2b1ba97e307be6ab72ac8258ab0bafe90441632a6945a34
 Description: GNOME dashboard for network and device security status
  Shows NetworkManager connection and VPN state, UFW, AppArmor, Secure Boot,
  root filesystem encryption and the locally cached update summary. Reports
