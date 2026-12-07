@@ -42,33 +42,6 @@ Description: YARA-X pattern matching library (C API, shared library)
  library of its C API, used by Security Hub Defender to scan files and
  process memory against YARA rules.
 
-Package: linuxre
-Architecture: amd64
-Version: 0.1.0
-Priority: optional
-Section: admin
-Maintainer: LinuxRE Maintainers <291215135+phlthydelphya@users.noreply.github.com>
-Installed-Size: 4296
-Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), btrfs-progs, dbus, polkitd
-Filename: ./linuxre_0.1.0_amd64.deb
-Size: 1328742
-MD5sum: df3876e2f8ac2749ab0c7bc0e15c4521
-SHA1: 2dcc5f05763b7e19e3296030d73218ac017d5de5
-SHA256: 692f0b72e52a2f60c217c4bb8b07d7a6b696b3bae8e7448547b8ca3028d29838
-SHA512: 3a7f5d1e1cb1a626eb9e47383ebe00bca5bfaa402c100be596bc6a5d1dc5b731d0237d5bbd0157cfb2f285d1184867b9bb68e3a2b06511cc9f3477c91fd724d7
-Homepage: https://github.com/phlthydelphya/linuxre
-Description: system checkpoints and rollback for a Btrfs root in subvolume @
- LinuxRE takes read-only Btrfs checkpoints of the root and rolls the root
- back to one at the next boot, while the home, log and state subvolumes
- listed in persistent.list stay as they are. Warden Hub, when installed,
- grades each checkpoint with a signed stamp.
- .
- This package provides linuxred (the org.linuxre.Manager1 D-Bus service),
- the restore and package reconcile helpers, the rollback switch for dracut
- and initramfs-tools, the APT hook and the polkit action. It activates only
- on a root in Btrfs subvolume @ with /var/lib/linuxre on @linuxre, and it
- never converts a layout: on any other root it stays installed and inactive.
-
 Package: security-hub-firewall-mechanism
 Architecture: all
 Version: 0.6.1
@@ -152,18 +125,18 @@ Description: eBPF-based security observability and runtime enforcement
 
 Package: wardenhub-archive
 Architecture: all
-Version: 2
+Version: 3
 Priority: optional
 Section: admin
-Maintainer: Warden Hub Maintainers <security-hub-defender@users.noreply.github.com>
+Maintainer: a PhlthyPhresh Production <security-hub-defender@users.noreply.github.com>
 Installed-Size: 38
 Depends: apt (>= 2.4)
-Filename: ./wardenhub-archive_2_all.deb
-Size: 7442
-MD5sum: dcb353d81c03422df4940f23dff35235
-SHA1: 46319068e3b186c9a00559f706bf19e5ad922070
-SHA256: e3fce180c7ae2c48d04b53c9a8e6b56a4d2b8ba7b612fc9880a73e7ae92d0820
-SHA512: 0f0db2879f051d008ad8fed3ec72e17836be1f68ccceaaecfbd842dda4771ee9ab67a4c5ae9f61835bc6d2f47c67786e2374c4f5087d44a598b4243de9396589
+Filename: ./wardenhub-archive_3_all.deb
+Size: 7718
+MD5sum: ab2db5b3af1987295caf74f2d92c9258
+SHA1: 9f776c03e90b30b90d5747e1a14e35b8c33fc0f3
+SHA256: e9f84ccf4f709fe2dc59fb1be753d0397cea547a5ea737188ef8a11d4a3980fa
+SHA512: 26706906ecba3a6063fb53fc79e4e59a5174108377f0adf288bd052712333e7ee78c5c580be117c4017d85c606b99c02cfedb83ce77573a2ee7b8fee5009c223
 Homepage: https://github.com/phlthydelphya/wardenhub
 Description: Warden Hub repository setup and first install
  Adds the signed Warden Hub APT repository (its public key, a sources
@@ -176,23 +149,23 @@ Description: Warden Hub repository setup and first install
 
 Package: wardenhub
 Architecture: amd64
-Version: 0.3.0
+Version: 0.3.1
 Priority: optional
 Section: admin
-Maintainer: Warden Hub Maintainers <security-hub-defender@users.noreply.github.com>
-Installed-Size: 61621
+Maintainer: a PhlthyPhresh Production <security-hub-defender@users.noreply.github.com>
+Installed-Size: 61680
 Depends: libc6 (>= 2.34), libyara-x-capi1 (>= 1.22.0), init-system-helpers (>= 1.52), adduser, apparmor, clamav, clamav-daemon, clamav-freshclam, dbus, tetragon (>= 1.7.1)
 Recommends: fangfrisch, libnotify-bin, security-hub (>= 0.6.0)
 Suggests: fapolicyd
 Conflicts: shdefender
 Breaks: security-hub (<< 0.6.0)
 Replaces: shdefender
-Filename: ./wardenhub_0.3.0_amd64.deb
-Size: 20624462
-MD5sum: 18bc1af63a3734c96f3fefe817ef5f8c
-SHA1: 0af90af4f6fc1815f645009da17bb5a97b9f4997
-SHA256: 52f010b793775c607f69866afba563aac5053a7155e1b5b18d239d5a1cc0dc40
-SHA512: 669b36f18b58c60259288e9f2846304040ba7fc092807b074f48d8887acd69c4d43616b09c9477569b3e6becf72f88dc815458343cfa91b8b1da2c918cc3db53
+Filename: ./wardenhub_0.3.1_amd64.deb
+Size: 20635830
+MD5sum: e0f2a4e56ab04d9ca33cdefbc85b5c1b
+SHA1: c92dde197a339c2d89bd4d666b703db1b6d4f375
+SHA256: 415eee0d6bde2af7c7de4f3736dc97910acfc50ed200556ab2208b5d42f826e6
+SHA512: 53941cac4a59079e4dd0d8e98e00707e2e3916d3dcae965d211e88a88a477307802a3026e239b1ccc23bd841f4655e584086e72ad8cd7373721c9eb5cc60ae80
 Homepage: https://github.com/phlthydelphya/wardenhub
 Description: endpoint protection agent (real-time anti-malware and lightweight EDR)
  Warden Hub combines ClamAV, YARA-X, package integrity checks and
