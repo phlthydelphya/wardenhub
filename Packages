@@ -132,11 +132,11 @@ Maintainer: a PhlthyPhresh Production <security-hub-defender@users.noreply.githu
 Installed-Size: 38
 Depends: apt (>= 2.4)
 Filename: ./wardenhub-archive_3_all.deb
-Size: 7718
-MD5sum: ab2db5b3af1987295caf74f2d92c9258
-SHA1: 9f776c03e90b30b90d5747e1a14e35b8c33fc0f3
-SHA256: e9f84ccf4f709fe2dc59fb1be753d0397cea547a5ea737188ef8a11d4a3980fa
-SHA512: 26706906ecba3a6063fb53fc79e4e59a5174108377f0adf288bd052712333e7ee78c5c580be117c4017d85c606b99c02cfedb83ce77573a2ee7b8fee5009c223
+Size: 7694
+MD5sum: 292d68ec37e22beb4396a808a772372e
+SHA1: 3bd5047d22594242e67b3f180636ffd968e1f445
+SHA256: b885ec2bfbc881b56f5631346c05b5123a15ac7dd471419f0d880703f55092d2
+SHA512: 9c2c76a5b7437b8e0cee1ccc9a2a2c2eeee19491d8236b59cdc613f50dde561b70d90bdcca4fb24296b968a8ab596765a09f8a500d0f5b471078dc184c13eded
 Homepage: https://github.com/phlthydelphya/wardenhub
 Description: Warden Hub repository setup and first install
  Adds the signed Warden Hub APT repository (its public key, a sources
@@ -149,23 +149,23 @@ Description: Warden Hub repository setup and first install
 
 Package: wardenhub
 Architecture: amd64
-Version: 0.3.1
+Version: 0.3.3
 Priority: optional
 Section: admin
 Maintainer: a PhlthyPhresh Production <security-hub-defender@users.noreply.github.com>
-Installed-Size: 61680
+Installed-Size: 61804
 Depends: libc6 (>= 2.34), libyara-x-capi1 (>= 1.22.0), init-system-helpers (>= 1.52), adduser, apparmor, clamav, clamav-daemon, clamav-freshclam, dbus, tetragon (>= 1.7.1)
 Recommends: fangfrisch, libnotify-bin, security-hub (>= 0.6.0)
 Suggests: fapolicyd
 Conflicts: shdefender
 Breaks: security-hub (<< 0.6.0)
 Replaces: shdefender
-Filename: ./wardenhub_0.3.1_amd64.deb
-Size: 20635830
-MD5sum: e0f2a4e56ab04d9ca33cdefbc85b5c1b
-SHA1: c92dde197a339c2d89bd4d666b703db1b6d4f375
-SHA256: 415eee0d6bde2af7c7de4f3736dc97910acfc50ed200556ab2208b5d42f826e6
-SHA512: 53941cac4a59079e4dd0d8e98e00707e2e3916d3dcae965d211e88a88a477307802a3026e239b1ccc23bd841f4655e584086e72ad8cd7373721c9eb5cc60ae80
+Filename: ./wardenhub_0.3.3_amd64.deb
+Size: 20685690
+MD5sum: 0666630d3bfc5111e428c16249eadec9
+SHA1: 11c9c826fc3cb4c33a11ef4415c0a66135b79db9
+SHA256: 150686f1f75a0e3aa61109870657f6b3a7a2cfa6da9c353861d54fa1665aa114
+SHA512: 31511b9f660feb85cf4b639fa119e966cfa1d0796f2e7dbd4499acbc1e30f73485a849090e876ec716f69a5f9ad41326729419815d664409030abf8592c70634
 Homepage: https://github.com/phlthydelphya/wardenhub
 Description: endpoint protection agent (real-time anti-malware and lightweight EDR)
  Warden Hub combines ClamAV, YARA-X, package integrity checks and

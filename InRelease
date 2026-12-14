@@ -2,35 +2,35 @@
 Hash: SHA512
 
 Architectures: amd64 all
-Date: Mon, 07 Dec 2026 03:01:03 +0000
+Date: Mon, 14 Dec 2026 16:51:16 +0000
 Description: Warden Hub endpoint protection
 Label: Warden Hub
 Origin: Warden Hub
 Suite: stable
 MD5Sum:
- 159563d843868a21f1c7f2205b98ecf3             8675 Packages
- ee3d78b2412450951d66df9de77170e0             3907 Packages.gz
- b28e1d113780fbb43c3b5548b0db3006             3868 Packages.xz
- 1c5ab4644acf3441bb367fd178a3531e              158 Release
+ 813aaa8945fab59101cdcac180b42eca             8675 Packages
+ 7ce79ef2f0ea3d1b13d5d9fd767f9de9             3907 Packages.gz
+ a72d6ca66515f29c703ecb553f5f8704             3864 Packages.xz
+ a8396854291aed144e0b03a25cd8cdc9              158 Release
 SHA1:
- d93c2f98c8a7a9f69f5e827a3b694f6befc2d5dc             8675 Packages
- 240572d9dd3c2ae50a66f7b098eaeeff68febcb9             3907 Packages.gz
- 4969b578b8d769cc7ff607de7b799debeddd38eb             3868 Packages.xz
- f59cb40290fbd1d506ddda14a6c8c492f1c1bc45              158 Release
+ 19239e6ff4f58c3827c98344271e7e0ac51131ce             8675 Packages
+ 07a269852f880a59bbc804c3e6e0cf65881fa436             3907 Packages.gz
+ 07ff199313fbbf9cd008217068109413d87c3a42             3864 Packages.xz
+ 7f133d36036d8cd4c62db878a70f7e4eb67bcf42              158 Release
 SHA256:
- 29bfb24cae5633cc910a5f64342e303fb8e46fde1f9f58db6b1e67aef69a0794             8675 Packages
- 3b2cbca74f8984cb4501cb21c24ea6f00bd8b3b40a96eaa46f3908d0f46bb996             3907 Packages.gz
- 3334c15513749f46a04fa1aab93f72df4e2de8b70fdeb842793d925c54072d5c             3868 Packages.xz
- 3a2431d39bfba075c3b7e5b2c72352287643b13b7c596a5fd930574fa4c9828c              158 Release
+ 2b08ff6bf0e507e69e86092506d457d9a9934c7532a60c7b7bafca5b76ce8a93             8675 Packages
+ 1914b7882f0ade90d3f9ada7402ed557de4de337a5463cd337d3af8d70db1785             3907 Packages.gz
+ 8a34ae3a3c7cc93883d7a884f9abda17ccc9e67e9e8bc34e79b3c6599ee15acf             3864 Packages.xz
+ c8073d8cdeb290f1b00d7d62f4d6e631abbea829629cce71c2e98ace5de27d56              158 Release
 SHA512:
- 86eb24e7b295694f6019d9722f28ca2d7f93bdd23adbf6d8dbe4eb820044bb03a251fb6c38bbb5c50ccf19df3b02fa6fbcf0f602ae3fed5e424a23d45d7eb441             8675 Packages
- 1a3b6c5a4ba5a3f317cb0b67fbb9c22985be663652f2ab0dd07105fc6e7126498ceac385f3eb536868a76b3327cc06dd587bfdf6a65b7a1eba89cba747e80e76             3907 Packages.gz
- 99bd4969a3f533cda61e151132c11e3d1d6beff5521183f8649fd19421351bb09eb605628638563878921becca10f573b37037fa4bdb02a2a7235c816ef48556             3868 Packages.xz
- 83040824c95e5bee16a8cb1f082762977301983a774ad00de275a8ccc5bf8c6f16fcdce8f7e7fe2dc8b993e1ed17640677b5247e06f59c3ae50ab0110e6717c1              158 Release
+ 81762598753fd391fdfe9ff0fae111fa1541cf8b100f81ca87984249c3bdda615e37080f94a269ba7f39da2d62f67be3f4b29c685a75f13c2bbbf8d3a045bdb4             8675 Packages
+ 9565cacffeb309ccdf4afe85aa92e603411975b151d9d0645f6bdecb57c3dac509f2aa5f73667420f84504da893e41fa6a304d4f421de0bec73a0b1289b58704             3907 Packages.gz
+ f03d605da930e9ea048a863b4c4002816dda79c9dcc8f93ae78a84f619884f377aa1d0fc0e1faec898182a8de38cd79e1f34b310bad0d261d185b5dbd562da1d             3864 Packages.xz
+ bfdc36d25fb12e98ac89bafc196e6658b22bcc0c6f9033d6d4992ed7f53ed65d2ea67afedc967143f29b615d9cffd0d78be10c851bab164faafea66cd38cd80b              158 Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQtrl5aNizQxbOtjB6icxO25JaKBAUCaxYhbwAKCRCicxO25JaK
-BKURAP9gmtWOusBJOWfNDxDKiGGtcQ5lc7otJl3dK6WKeqbqaAEAopTOU1QPVHht
-dzGYfp4gHeQr+Fc4ooctrQZB4rZimgo=
-=1t49
+iHUEARYKAB0WIQQtrl5aNizQxbOtjB6icxO25JaKBAUCayAehAAKCRCicxO25JaK
+BP/VAQCyIbR9Xbx2ToOE60bxlJu7AYNTGpI90j2CsLsIzVLtMwEAgqdZMZ8lMFlt
+ppUT+rnciHVT9KyWyvi8Z8Jwy+M4wg0=
+=GrtI
 -----END PGP SIGNATURE-----
