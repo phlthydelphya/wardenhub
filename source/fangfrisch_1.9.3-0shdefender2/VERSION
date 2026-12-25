@@ -1,0 +1,4 @@
+# fangfrisch release pinned for the shdefender distro. Update both lines together.
+version=1.9.3
+sdist_sha256=d62492e559e3dd448a93543ecbfe6d9f2f1cbb813ebf84d4f8cdd351957f5fb2
+sdist_url=https://files.pythonhosted.org/packages/71/4e/75259cb19ebea7e0bfbfc3a062b63f1051c5058f095450728686d5ea67a0/fangfrisch-1.9.3.tar.gz
