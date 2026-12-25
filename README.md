@@ -26,3 +26,7 @@ is signed by any other key.
 [fangfrisch](https://github.com/rseichter/fangfrisch) by Ralph Seichter, licensed under
 GPL-3.0-or-later. Its complete source, with our packaging and build steps, is in
 [`source/fangfrisch_1.9.3-0shdefender2`](https://github.com/phlthydelphya/wardenhub/tree/main/source/fangfrisch_1.9.3-0shdefender2).
+
+`tetragon_1.7.1+shd1_amd64.deb` holds [Tetragon](https://github.com/cilium/tetragon) 1.7.1 as its authors
+released it. We distribute its eBPF programs under GPL-2.0. The source is in
+[`source/tetragon_1.7.1+shd1`](https://github.com/phlthydelphya/wardenhub/tree/main/source/tetragon_1.7.1%2Bshd1).
